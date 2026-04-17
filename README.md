@@ -1,5 +1,4 @@
-# AI-Driven-Carrer-Guidance-System
-
+# AI-Driven-Career-Guidance-System
 
 ## 📌 Overview
 This project presents an AI-based career recommendation system that predicts suitable career paths for students by combining **psychometric profiling** and **technical skill assessment**.
